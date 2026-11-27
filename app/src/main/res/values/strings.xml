@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TX20 PRO</string>
+    <string name="app_subtitle">SMART REMOTE &amp; AIR MOUSE</string>
+    <string name="developed_by">DEVELOPED BY</string>
+    <string name="developer_name_exact">Torikul Islam Tonmoy</string>
+    <string name="developer_footer_prefix">Developer: </string>
+    <string name="developer_footer_name">Torikul Islam Tonmoy</string>
+    <string name="accessibility_service_label">TX20 PRO Air Mouse &amp; Remote</string>
+    <string name="accessibility_service_description">Allows TX20 PRO (when used in TV Box Receiver Mode) to show the floating Air Mouse cursor and perform taps, double-taps, scrolling, Home, Back, Power Dialog, focus navigation, and text input on your Android 7 TV Box over local Wi-Fi.</string>
+    <string name="cd_developer_facebook_photo">Facebook profile screenshot of Torikul Islam Tonmoy</string>
+    <string name="cd_whatsapp_contact">Contact developer on WhatsApp</string>
+    <string name="cd_power_button">Power</string>
+    <string name="cd_home_button">Home</string>
+    <string name="cd_back_button">Back</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_volume_up">Volume Up</string>
+    <string name="cd_volume_down">Volume Down</string>
+    <string name="cd_volume_mute">Mute</string>
+    <string name="cd_dpad_up">Navigate Up</string>
+    <string name="cd_dpad_down">Navigate Down</string>
+    <string name="cd_dpad_left">Navigate Left</string>
+    <string name="cd_dpad_right">Navigate Right</string>
+    <string name="cd_dpad_ok">OK</string>
+    <string name="cd_keyboard_button">Open TV Keyboard</string>
+    <string name="cd_reconnect_button">Reconnect to TV Box</string>
+    <string name="cd_devices_button">Scan and pair devices</string>
+    <string name="cd_settings_button">Settings and Mode Switcher</string>
+    <string name="cd_info_button">Compatibility and setup info</string>
+</resources>
